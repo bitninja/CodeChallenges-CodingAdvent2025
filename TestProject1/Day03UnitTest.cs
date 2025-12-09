@@ -14,4 +14,16 @@ public class Day03UnitTest
     {
         Assert.Equal(357, CreateDay().GetOptimalJoltageSum(TestSmallInput.Split('\n').ToList()));
     }
+    
+    [Fact]
+    public void TestGetOptimalJotageBySizeSum()
+    {
+        Assert.Equal(3121910778619, CreateDay().GetOptimalJotageBySizeSum(TestSmallInput.Split('\n').ToList()));
+    }
+    
+    [Fact]
+    public void TestGetOptimalJotageBySizeSum_EdgeCase()
+    {
+        Assert.Equal(99839, CreateDay().GetOptimalJotageBySizeSum(["891129811139"], 5));
+    }
 }
